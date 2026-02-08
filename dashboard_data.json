@@ -1,0 +1,727 @@
+{
+  "dataset": [
+    {
+      "response_id": 1,
+      "age": 56,
+      "gender": "Female",
+      "satisfaction": 1.4883518188026934,
+      "recommendation": 3.772547126671503
+    },
+    {
+      "response_id": 2,
+      "age": 69,
+      "gender": "Female",
+      "satisfaction": 2.4251913523078996,
+      "recommendation": 5.882862074994094
+    },
+    {
+      "response_id": 3,
+      "age": 46,
+      "gender": "Female",
+      "satisfaction": 4.627313766183017,
+      "recommendation": 5.57932669154884
+    },
+    {
+      "response_id": 4,
+      "age": 32,
+      "gender": "Other",
+      "satisfaction": 2.0885289975385413,
+      "recommendation": 6.726993563673059
+    },
+    {
+      "response_id": 5,
+      "age": 60,
+      "gender": "Other",
+      "satisfaction": 3.5907604821654493,
+      "recommendation": 3.2541563674502574
+    },
+    {
+      "response_id": 6,
+      "age": 25,
+      "gender": "Female",
+      "satisfaction": 1.0020815079812633,
+      "recommendation": 6.308837628044895
+    },
+    {
+      "response_id": 7,
+      "age": 78,
+      "gender": "Other",
+      "satisfaction": 2.410275425336676,
+      "recommendation": 9.810035724475082
+    },
+    {
+      "response_id": 8,
+      "age": 38,
+      "gender": "Male",
+      "satisfaction": 2.219125032632116,
+      "recommendation": 5.380679376635096
+    },
+    {
+      "response_id": 9,
+      "age": 56,
+      "gender": "Female",
+      "satisfaction": 1.658623412571767,
+      "recommendation": 9.154889089466986
+    },
+    {
+      "response_id": 10,
+      "age": 75,
+      "gender": "Male",
+      "satisfaction": 3.136357677501768,
+      "recommendation": 4.909549289593858
+    },
+    {
+      "response_id": 11,
+      "age": 36,
+      "gender": "Male",
+      "satisfaction": 2.939319885435933,
+      "recommendation": 4.150705669252082
+    },
+    {
+      "response_id": 12,
+      "age": 40,
+      "gender": "Female",
+      "satisfaction": 3.7697441315610813,
+      "recommendation": 6.805930258275083
+    },
+    {
+      "response_id": 13,
+      "age": 28,
+      "gender": "Other",
+      "satisfaction": 2.077649335194086,
+      "recommendation": 7.020316536967897
+    },
+    {
+      "response_id": 14,
+      "age": 28,
+      "gender": "Male",
+      "satisfaction": 1.9765020889910967,
+      "recommendation": 8.777508085647128
+    },
+    {
+      "response_id": 15,
+      "age": 41,
+      "gender": "Female",
+      "satisfaction": 1.6731641686917222,
+      "recommendation": 3.0716674141739975
+    },
+    {
+      "response_id": 16,
+      "age": 70,
+      "gender": "Male",
+      "satisfaction": 1.875056878292281,
+      "recommendation": 5.492740418962771
+    },
+    {
+      "response_id": 17,
+      "age": 53,
+      "gender": "Male",
+      "satisfaction": 3.2324080080693647,
+      "recommendation": 6.148037792882648
+    },
+    {
+      "response_id": 18,
+      "age": 57,
+      "gender": "Male",
+      "satisfaction": 2.6153446842321633,
+      "recommendation": 7.916986128756781
+    },
+    {
+      "response_id": 19,
+      "age": 41,
+      "gender": "Male",
+      "satisfaction": 1.2595689884359262,
+      "recommendation": 1.3924339457899038
+    },
+    {
+      "response_id": 20,
+      "age": 20,
+      "gender": "Other",
+      "satisfaction": 2.0156616557373788,
+      "recommendation": 9.95095459717607
+    },
+    {
+      "response_id": 21,
+      "age": 39,
+      "gender": "Male",
+      "satisfaction": 1.9875042513544048,
+      "recommendation": 5.229500625918487
+    },
+    {
+      "response_id": 22,
+      "age": 70,
+      "gender": "Male",
+      "satisfaction": 3.7852170913591534,
+      "recommendation": 3.5160430761708272
+    },
+    {
+      "response_id": 23,
+      "age": 19,
+      "gender": "Male",
+      "satisfaction": 3.849082359697768,
+      "recommendation": 8.95144620039633
+    },
+    {
+      "response_id": 24,
+      "age": 41,
+      "gender": "Other",
+      "satisfaction": 1.5923477198135996,
+      "recommendation": 7.729468965076725
+    },
+    {
+      "response_id": 25,
+      "age": 61,
+      "gender": "Male",
+      "satisfaction": 4.990961940195767,
+      "recommendation": 9.577646623215578
+    },
+    {
+      "response_id": 26,
+      "age": 47,
+      "gender": "Male",
+      "satisfaction": 2.06712405710114,
+      "recommendation": 3.9767527420346234
+    },
+    {
+      "response_id": 27,
+      "age": 55,
+      "gender": "Other",
+      "satisfaction": 4.906459823330612,
+      "recommendation": 5.974884701519409
+    },
+    {
+      "response_id": 28,
+      "age": 19,
+      "gender": "Other",
+      "satisfaction": 2.644148053272925,
+      "recommendation": 6.150632222537545
+    },
+    {
+      "response_id": 29,
+      "age": 77,
+      "gender": "Other",
+      "satisfaction": 1.1322029316021935,
+      "recommendation": 9.82298425344441
+    },
+    {
+      "response_id": 30,
+      "age": 38,
+      "gender": "Male",
+      "satisfaction": 2.380284992106732,
+      "recommendation": 1.6781163040551539
+    },
+    {
+      "response_id": 31,
+      "age": 50,
+      "gender": "Other",
+      "satisfaction": 3.537405378805455,
+      "recommendation": 3.7512731735846367
+    },
+    {
+      "response_id": 32,
+      "age": 29,
+      "gender": "Other",
+      "satisfaction": 3.722821806219067,
+      "recommendation": 2.7181992803531143
+    },
+    {
+      "response_id": 33,
+      "age": 75,
+      "gender": "Male",
+      "satisfaction": 3.1237383332685456,
+      "recommendation": 3.4162737120114115
+    },
+    {
+      "response_id": 34,
+      "age": 39,
+      "gender": "Other",
+      "satisfaction": 2.7911326582923666,
+      "recommendation": 5.367518868486841
+    },
+    {
+      "response_id": 35,
+      "age": 78,
+      "gender": "Male",
+      "satisfaction": 3.211572356285312,
+      "recommendation": 4.354181803846444
+    },
+    {
+      "response_id": 36,
+      "age": 61,
+      "gender": "Female",
+      "satisfaction": 3.370786895517574,
+      "recommendation": 4.5522232012852495
+    },
+    {
+      "response_id": 37,
+      "age": 42,
+      "gender": "Other",
+      "satisfaction": 1.323413305330861,
+      "recommendation": 8.597918266536801
+    },
+    {
+      "response_id": 38,
+      "age": 66,
+      "gender": "Female",
+      "satisfaction": 2.478617824245618,
+      "recommendation": 9.370151513297486
+    },
+    {
+      "response_id": 39,
+      "age": 44,
+      "gender": "Male",
+      "satisfaction": 1.9686397531097035,
+      "recommendation": 1.633745177645895
+    },
+    {
+      "response_id": 40,
+      "age": 76,
+      "gender": "Other",
+      "satisfaction": 4.2125590255195835,
+      "recommendation": 2.8802684585382416
+    },
+    {
+      "response_id": 41,
+      "age": 59,
+      "gender": "Male",
+      "satisfaction": 2.8812025377841537,
+      "recommendation": 7.040291651416456
+    },
+    {
+      "response_id": 42,
+      "age": 45,
+      "gender": "Female",
+      "satisfaction": 4.933692563579372,
+      "recommendation": 4.227821031665475
+    },
+    {
+      "response_id": 43,
+      "age": 77,
+      "gender": "Male",
+      "satisfaction": 2.5952977697782122,
+      "recommendation": 3.2874728416276486
+    },
+    {
+      "response_id": 44,
+      "age": 33,
+      "gender": "Other",
+      "satisfaction": 4.265727492877536,
+      "recommendation": 3.657615295770449
+    },
+    {
+      "response_id": 45,
+      "age": 32,
+      "gender": "Other",
+      "satisfaction": 4.193380499938204,
+      "recommendation": 3.9029568781474047
+    },
+    {
+      "response_id": 46,
+      "age": 79,
+      "gender": "Female",
+      "satisfaction": 1.6028701758617179,
+      "recommendation": 8.63802815432207
+    },
+    {
+      "response_id": 47,
+      "age": 79,
+      "gender": "Male",
+      "satisfaction": 3.0327951069628747,
+      "recommendation": 2.2295919829782593
+    },
+    {
+      "response_id": 48,
+      "age": 64,
+      "gender": "Other",
+      "satisfaction": 3.7832512271635275,
+      "recommendation": 7.380198972191067
+    },
+    {
+      "response_id": 49,
+      "age": 79,
+      "gender": "Female",
+      "satisfaction": 4.433435219254879,
+      "recommendation": 5.97537979217117
+    },
+    {
+      "response_id": 50,
+      "age": 68,
+      "gender": "Other",
+      "satisfaction": 2.303835620807539,
+      "recommendation": 3.6685912928301865
+    },
+    {
+      "response_id": 51,
+      "age": 61,
+      "gender": "Other",
+      "satisfaction": 1.8809641902621932,
+      "recommendation": 4.778027708016488
+    },
+    {
+      "response_id": 52,
+      "age": 72,
+      "gender": "Male",
+      "satisfaction": 3.8445981297520713,
+      "recommendation": 3.3058624923501227
+    },
+    {
+      "response_id": 53,
+      "age": 69,
+      "gender": "Other",
+      "satisfaction": 4.238004184558862,
+      "recommendation": 6.503623397791125
+    },
+    {
+      "response_id": 54,
+      "age": 74,
+      "gender": "Male",
+      "satisfaction": 2.3946639491669175,
+      "recommendation": 1.7343476236021633
+    },
+    {
+      "response_id": 55,
+      "age": 20,
+      "gender": "Other",
+      "satisfaction": 1.384706204365683,
+      "recommendation": 1.046663764965881
+    },
+    {
+      "response_id": 56,
+      "age": 54,
+      "gender": "Female",
+      "satisfaction": 4.762093057958416,
+      "recommendation": 6.651049734537724
+    },
+    {
+      "response_id": 57,
+      "age": 68,
+      "gender": "Other",
+      "satisfaction": 2.5902880843500893,
+      "recommendation": 2.74846558160838
+    },
+    {
+      "response_id": 58,
+      "age": 24,
+      "gender": "Male",
+      "satisfaction": 3.0710054021099205,
+      "recommendation": 1.638468252999349
+    },
+    {
+      "response_id": 59,
+      "age": 38,
+      "gender": "Male",
+      "satisfaction": 4.350840423629312,
+      "recommendation": 4.571054444924996
+    },
+    {
+      "response_id": 60,
+      "age": 26,
+      "gender": "Female",
+      "satisfaction": 3.702760468157123,
+      "recommendation": 1.4569167793545725
+    },
+    {
+      "response_id": 61,
+      "age": 56,
+      "gender": "Other",
+      "satisfaction": 3.9408644769630885,
+      "recommendation": 8.97955434055594
+    },
+    {
+      "response_id": 62,
+      "age": 35,
+      "gender": "Other",
+      "satisfaction": 1.8362864829508547,
+      "recommendation": 1.2485509468633422
+    },
+    {
+      "response_id": 63,
+      "age": 21,
+      "gender": "Female",
+      "satisfaction": 3.1657918953102633,
+      "recommendation": 6.209784059568029
+    },
+    {
+      "response_id": 64,
+      "age": 42,
+      "gender": "Other",
+      "satisfaction": 3.7831375973803287,
+      "recommendation": 4.946267107162782
+    },
+    {
+      "response_id": 65,
+      "age": 77,
+      "gender": "Other",
+      "satisfaction": 1.9142000871891987,
+      "recommendation": 7.048235217656795
+    },
+    {
+      "response_id": 66,
+      "age": 31,
+      "gender": "Male",
+      "satisfaction": 1.6998197083837447,
+      "recommendation": 3.953374007272587
+    },
+    {
+      "response_id": 67,
+      "age": 67,
+      "gender": "Other",
+      "satisfaction": 4.928673373317743,
+      "recommendation": 2.3953745505496977
+    },
+    {
+      "response_id": 68,
+      "age": 75,
+      "gender": "Other",
+      "satisfaction": 3.066543565084057,
+      "recommendation": 9.83656799479478
+    },
+    {
+      "response_id": 69,
+      "age": 26,
+      "gender": "Female",
+      "satisfaction": 2.043316699321636,
+      "recommendation": 8.55040151862427
+    },
+    {
+      "response_id": 70,
+      "age": 43,
+      "gender": "Female",
+      "satisfaction": 4.985014799031697,
+      "recommendation": 8.743641564805078
+    },
+    {
+      "response_id": 71,
+      "age": 70,
+      "gender": "Male",
+      "satisfaction": 4.8616774051551745,
+      "recommendation": 3.2522622446427762
+    },
+    {
+      "response_id": 72,
+      "age": 19,
+      "gender": "Other",
+      "satisfaction": 3.2331738144283904,
+      "recommendation": 1.3495126098648087
+    },
+    {
+      "response_id": 73,
+      "age": 37,
+      "gender": "Other",
+      "satisfaction": 4.530545372757359,
+      "recommendation": 3.7293896320590054
+    },
+    {
+      "response_id": 74,
+      "age": 45,
+      "gender": "Other",
+      "satisfaction": 1.7548284333655175,
+      "recommendation": 5.833741844769899
+    },
+    {
+      "response_id": 75,
+      "age": 64,
+      "gender": "Male",
+      "satisfaction": 2.1154854103687275,
+      "recommendation": 3.939861176164368
+    },
+    {
+      "response_id": 76,
+      "age": 77,
+      "gender": "Male",
+      "satisfaction": 3.801431319891085,
+      "recommendation": 8.450821034088298
+    },
+    {
+      "response_id": 77,
+      "age": 24,
+      "gender": "Female",
+      "satisfaction": 4.386644568953224,
+      "recommendation": 3.443886242377677
+    },
+    {
+      "response_id": 78,
+      "age": 61,
+      "gender": "Male",
+      "satisfaction": 4.42529716751237,
+      "recommendation": 9.687266473516928
+    },
+    {
+      "response_id": 79,
+      "age": 78,
+      "gender": "Other",
+      "satisfaction": 2.6180325084887603,
+      "recommendation": 5.115386454523557
+    },
+    {
+      "response_id": 80,
+      "age": 25,
+      "gender": "Other",
+      "satisfaction": 4.551080395043839,
+      "recommendation": 8.578207675107834
+    },
+    {
+      "response_id": 81,
+      "age": 64,
+      "gender": "Male",
+      "satisfaction": 4.4037137950700505,
+      "recommendation": 2.749420305953857
+    },
+    {
+      "response_id": 82,
+      "age": 52,
+      "gender": "Other",
+      "satisfaction": 4.742539976883791,
+      "recommendation": 4.702185145510107
+    },
+    {
+      "response_id": 83,
+      "age": 31,
+      "gender": "Other",
+      "satisfaction": 4.141362604455774,
+      "recommendation": 7.295609896904745
+    },
+    {
+      "response_id": 84,
+      "age": 34,
+      "gender": "Male",
+      "satisfaction": 3.6759530188569145,
+      "recommendation": 2.2451778317602122
+    },
+    {
+      "response_id": 85,
+      "age": 53,
+      "gender": "Male",
+      "satisfaction": 3.3227464857458187,
+      "recommendation": 2.1947088001867283
+    },
+    {
+      "response_id": 86,
+      "age": 67,
+      "gender": "Other",
+      "satisfaction": 2.4891310662469723,
+      "recommendation": 9.72583180402743
+    },
+    {
+      "response_id": 87,
+      "age": 57,
+      "gender": "Other",
+      "satisfaction": 4.760533769831113,
+      "recommendation": 7.431355937619569
+    },
+    {
+      "response_id": 88,
+      "age": 21,
+      "gender": "Other",
+      "satisfaction": 4.894655347021269,
+      "recommendation": 1.369607650910882
+    },
+    {
+      "response_id": 89,
+      "age": 19,
+      "gender": "Female",
+      "satisfaction": 2.1356838989498628,
+      "recommendation": 4.589388113003151
+    },
+    {
+      "response_id": 90,
+      "age": 79,
+      "gender": "Female",
+      "satisfaction": 2.221455441377574,
+      "recommendation": 4.901686638226678
+    },
+    {
+      "response_id": 91,
+      "age": 23,
+      "gender": "Female",
+      "satisfaction": 2.9424550143449064,
+      "recommendation": 7.696383786992039
+    },
+    {
+      "response_id": 92,
+      "age": 71,
+      "gender": "Male",
+      "satisfaction": 2.7936965719449893,
+      "recommendation": 3.257744746119951
+    },
+    {
+      "response_id": 93,
+      "age": 59,
+      "gender": "Female",
+      "satisfaction": 4.977829850443283,
+      "recommendation": 2.6590030689823303
+    },
+    {
+      "response_id": 94,
+      "age": 21,
+      "gender": "Male",
+      "satisfaction": 1.7037010107093815,
+      "recommendation": 1.727856699554779
+    },
+    {
+      "response_id": 95,
+      "age": 71,
+      "gender": "Male",
+      "satisfaction": 1.0723014544620835,
+      "recommendation": 4.85483027446097
+    },
+    {
+      "response_id": 96,
+      "age": 46,
+      "gender": "Female",
+      "satisfaction": 2.9755748607337384,
+      "recommendation": 7.1964991068882975
+    },
+    {
+      "response_id": 97,
+      "age": 35,
+      "gender": "Female",
+      "satisfaction": 1.7152908368853153,
+      "recommendation": 1.5237423595759925
+    },
+    {
+      "response_id": 98,
+      "age": 43,
+      "gender": "Female",
+      "satisfaction": 2.4658751383314397,
+      "recommendation": 9.236923548638323
+    },
+    {
+      "response_id": 99,
+      "age": 61,
+      "gender": "Other",
+      "satisfaction": 3.976682092226249,
+      "recommendation": 4.98117006757994
+    },
+    {
+      "response_id": 100,
+      "age": 51,
+      "gender": "Female",
+      "satisfaction": 3.883759697008517,
+      "recommendation": 3.158086232416629
+    }
+  ],
+  "analysis_results": {
+    "sentiment_analysis": {
+      "distribution": {
+        "positive": 0.6,
+        "neutral": 0.25,
+        "negative": 0.15
+      }
+    }
+  },
+  "summary_stats": {
+    "total_responses": 100,
+    "total_questions": 5,
+    "data_quality_score": 8.5
+  },
+  "filter_options": {
+    "categorical": [
+      "gender"
+    ],
+    "numerical": [
+      "age",
+      "satisfaction"
+    ]
+  }
+}

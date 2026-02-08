@@ -1,0 +1,45 @@
+{
+  "system": {
+    "output_base_dir": "integrated_outputs",
+    "log_level": "INFO",
+    "preserve_intermediate_files": true,
+    "max_memory_usage_gb": 4
+  },
+  "cleaning": {
+    "audit_only": false,
+    "similarity_threshold": 0.85,
+    "duplicate_threshold": 0.98,
+    "outlier_method": "iqr",
+    "confidence_threshold": {
+      "text": 0.80,
+      "numeric": 0.90,
+      "categorical": 0.85
+    }
+  },
+  "analysis": {
+    "n_topics": 5,
+    "n_keywords": 10,
+    "sentiment_threshold": 0.1,
+    "semantic_cluster_threshold": 0.85,
+    "enable_sentiment_analysis": true,
+    "enable_topic_modeling": true,
+    "enable_keyword_extraction": true,
+    "enable_semantic_clustering": true
+  },
+  "insights": {
+    "output_formats": ["html", "pdf"],
+    "dashboard_port": 8501,
+    "visualization_dpi": 300,
+    "figure_size": [12, 8],
+    "color_palette": "viridis",
+    "enable_pandas_profiling": true,
+    "dashboard_theme": "light",
+    "chart_types": ["statistical", "sentiment", "correlations", "distributions"]
+  },
+  "performance": {
+    "parallel_processing": true,
+    "max_workers": 4,
+    "chunk_size": 1000,
+    "memory_optimization": true
+  }
+}
